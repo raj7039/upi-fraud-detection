@@ -1,0 +1,13 @@
+﻿
+Detection                 Caught   False pos.
+---------------------------------------------
+1 Mule collection          25/25            0
+2 Mule cash-out              3/3            0
+3 PIN brute force            9/9            0
+4 Account takeover           2/2            0
+5 Structuring                4/4            0
+---------------------------------------------
+Fraud transactions caught: 43/43
+Normal transactions wrongly flagged: 0 of 3023
+
+Saved flagged_transactions.csv

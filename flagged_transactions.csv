@@ -1,0 +1,44 @@
+txn_id,detection,timestamp,sender,receiver,amount,device_id,status,reason
+TXN000918,3 PIN brute force,2026-12-03 10:00:00,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000919,3 PIN brute force,2026-12-03 10:00:12,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000920,3 PIN brute force,2026-12-03 10:00:24,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000921,3 PIN brute force,2026-12-03 10:00:36,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000922,3 PIN brute force,2026-12-03 10:00:48,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000923,3 PIN brute force,2026-12-03 10:01:00,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000924,3 PIN brute force,2026-12-03 10:01:12,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000925,3 PIN brute force,2026-12-03 10:01:24,user007@upi,user050@upi,1000,dev-ATTACK1,FAILED,WRONG_PIN
+TXN000926,3 PIN brute force,2026-12-03 10:01:40,user007@upi,unknown77@upi,9000,dev-ATTACK1,SUCCESS,
+TXN001545,1 Mule collection,2026-12-04 22:00:53,user177@upi,mule01@upi,1592,dev-177,SUCCESS,
+TXN001547,1 Mule collection,2026-12-04 22:02:21,user196@upi,mule01@upi,1170,dev-196,SUCCESS,
+TXN001548,1 Mule collection,2026-12-04 22:05:12,user147@upi,mule01@upi,886,dev-147,SUCCESS,
+TXN001551,1 Mule collection,2026-12-04 22:06:11,user135@upi,mule01@upi,706,dev-135,SUCCESS,
+TXN001552,1 Mule collection,2026-12-04 22:06:50,user018@upi,mule01@upi,1676,dev-018,SUCCESS,
+TXN001554,1 Mule collection,2026-12-04 22:07:02,user116@upi,mule01@upi,1131,dev-116,SUCCESS,
+TXN001555,1 Mule collection,2026-12-04 22:07:07,user159@upi,mule01@upi,913,dev-159,SUCCESS,
+TXN001556,1 Mule collection,2026-12-04 22:07:41,user070@upi,mule01@upi,1160,dev-070,SUCCESS,
+TXN001557,1 Mule collection,2026-12-04 22:07:51,user001@upi,mule01@upi,1847,dev-001,SUCCESS,
+TXN001558,1 Mule collection,2026-12-04 22:07:57,user002@upi,mule01@upi,944,dev-002,SUCCESS,
+TXN001559,1 Mule collection,2026-12-04 22:08:50,user115@upi,mule01@upi,956,dev-115,SUCCESS,
+TXN001562,1 Mule collection,2026-12-04 22:10:20,user099@upi,mule01@upi,834,dev-099,SUCCESS,
+TXN001564,1 Mule collection,2026-12-04 22:12:06,user046@upi,mule01@upi,1964,dev-046,SUCCESS,
+TXN001565,1 Mule collection,2026-12-04 22:14:28,user004@upi,mule01@upi,1055,dev-004,SUCCESS,
+TXN001566,1 Mule collection,2026-12-04 22:14:34,user119@upi,mule01@upi,808,dev-119,SUCCESS,
+TXN001568,1 Mule collection,2026-12-04 22:18:10,user166@upi,mule01@upi,1437,dev-166,SUCCESS,
+TXN001569,1 Mule collection,2026-12-04 22:18:26,user102@upi,mule01@upi,1213,dev-102,SUCCESS,
+TXN001570,1 Mule collection,2026-12-04 22:19:56,user189@upi,mule01@upi,1881,dev-189,SUCCESS,
+TXN001571,1 Mule collection,2026-12-04 22:20:32,user110@upi,mule01@upi,580,dev-110,SUCCESS,
+TXN001572,1 Mule collection,2026-12-04 22:22:18,user084@upi,mule01@upi,1862,dev-084,SUCCESS,
+TXN001573,1 Mule collection,2026-12-04 22:26:12,user038@upi,mule01@upi,1168,dev-038,SUCCESS,
+TXN001574,1 Mule collection,2026-12-04 22:26:23,user086@upi,mule01@upi,803,dev-086,SUCCESS,
+TXN001575,1 Mule collection,2026-12-04 22:26:36,user005@upi,mule01@upi,760,dev-005,SUCCESS,
+TXN001577,1 Mule collection,2026-12-04 22:29:36,user165@upi,mule01@upi,1681,dev-165,SUCCESS,
+TXN001578,1 Mule collection,2026-12-04 22:29:42,user075@upi,mule01@upi,1145,dev-075,SUCCESS,
+TXN001579,2 Mule cash-out,2026-12-04 22:35:00,mule01@upi,cashout01@upi,12000,dev-MULE1,SUCCESS,
+TXN001580,2 Mule cash-out,2026-12-04 22:38:00,mule01@upi,cashout01@upi,12000,dev-MULE1,SUCCESS,
+TXN001583,2 Mule cash-out,2026-12-04 22:41:00,mule01@upi,cashout01@upi,12000,dev-MULE1,SUCCESS,
+TXN002149,4 Account takeover,2026-12-06 06:00:00,user042@upi,unknown88@upi,49000,dev-NEW9,SUCCESS,
+TXN002151,4 Account takeover,2026-12-06 06:02:00,user042@upi,unknown88@upi,48000,dev-NEW9,SUCCESS,
+TXN002385,5 Structuring,2026-12-06 19:00:00,user110@upi,newpayee0@upi,49900,dev-110,SUCCESS,
+TXN002389,5 Structuring,2026-12-06 19:20:00,user110@upi,newpayee1@upi,49900,dev-110,SUCCESS,
+TXN002395,5 Structuring,2026-12-06 19:40:00,user110@upi,newpayee2@upi,49900,dev-110,SUCCESS,
+TXN002406,5 Structuring,2026-12-06 20:00:00,user110@upi,newpayee3@upi,49900,dev-110,SUCCESS,
